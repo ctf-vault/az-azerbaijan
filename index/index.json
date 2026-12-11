@@ -1,4 +1,147 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "NovruzCTF 2026",
+          "path": "competitions/novruzctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "novruzctf-2026-main-crypto-001",
+                  "name": "Backup",
+                  "path": "competitions/novruzctf/2026/rounds/main/crypto/001-backup",
+                  "slug": "001-backup"
+                },
+                {
+                  "category": "forensics",
+                  "id": "novruzctf-2026-main-forensics-001",
+                  "name": "Broken_Hold_Music",
+                  "path": "competitions/novruzctf/2026/rounds/main/forensics/001-broken-hold-music",
+                  "slug": "001-broken-hold-music"
+                },
+                {
+                  "category": "forensics",
+                  "id": "novruzctf-2026-main-forensics-002",
+                  "name": "Last_Call",
+                  "path": "competitions/novruzctf/2026/rounds/main/forensics/002-last-call",
+                  "slug": "002-last-call"
+                },
+                {
+                  "category": "forensics",
+                  "id": "novruzctf-2026-main-forensics-003",
+                  "name": "You_cant_see_it",
+                  "path": "competitions/novruzctf/2026/rounds/main/forensics/003-you-cant-see-it",
+                  "slug": "003-you-cant-see-it"
+                },
+                {
+                  "category": "misc",
+                  "id": "novruzctf-2026-main-misc-001",
+                  "name": "BabySteg",
+                  "path": "competitions/novruzctf/2026/rounds/main/misc/001-babysteg",
+                  "slug": "001-babysteg"
+                },
+                {
+                  "category": "misc",
+                  "id": "novruzctf-2026-main-misc-002",
+                  "name": "One_Day_Exposed",
+                  "path": "competitions/novruzctf/2026/rounds/main/misc/002-one-day-exposed",
+                  "slug": "002-one-day-exposed"
+                },
+                {
+                  "category": "misc",
+                  "id": "novruzctf-2026-main-misc-003",
+                  "name": "Santas_message",
+                  "path": "competitions/novruzctf/2026/rounds/main/misc/003-santas-message",
+                  "slug": "003-santas-message"
+                },
+                {
+                  "category": "mobile",
+                  "id": "novruzctf-2026-main-mobile-001",
+                  "name": "BUTASEC_Red_Storm_Gizli_Anbar_FLAG2",
+                  "path": "competitions/novruzctf/2026/rounds/main/mobile/001-butasec-red-storm-gizli-anbar-flag2",
+                  "slug": "001-butasec-red-storm-gizli-anbar-flag2"
+                },
+                {
+                  "category": "mobile",
+                  "id": "novruzctf-2026-main-mobile-002",
+                  "name": "BUTASEC_Red_Storm_Last_Enemy_Flag_4",
+                  "path": "competitions/novruzctf/2026/rounds/main/mobile/002-butasec-red-storm-last-enemy-flag-4",
+                  "slug": "002-butasec-red-storm-last-enemy-flag-4"
+                },
+                {
+                  "category": "mobile",
+                  "id": "novruzctf-2026-main-mobile-003",
+                  "name": "BUTASEC_Red_Storm_Statik_Analiz_FLAG1",
+                  "path": "competitions/novruzctf/2026/rounds/main/mobile/003-butasec-red-storm-statik-analiz-flag1",
+                  "slug": "003-butasec-red-storm-statik-analiz-flag1"
+                },
+                {
+                  "category": "mobile",
+                  "id": "novruzctf-2026-main-mobile-004",
+                  "name": "BUTASEC_Red_Storm_b_k_Trafiki_Flag_3",
+                  "path": "competitions/novruzctf/2026/rounds/main/mobile/004-butasec-red-storm-b-k-trafiki-flag-3",
+                  "slug": "004-butasec-red-storm-b-k-trafiki-flag-3"
+                },
+                {
+                  "category": "osint",
+                  "id": "novruzctf-2026-main-osint-001",
+                  "name": "Switzerland_of_Asia",
+                  "path": "competitions/novruzctf/2026/rounds/main/osint/001-switzerland-of-asia",
+                  "slug": "001-switzerland-of-asia"
+                },
+                {
+                  "category": "rev",
+                  "id": "novruzctf-2026-main-rev-001",
+                  "name": "Analyze_Application",
+                  "path": "competitions/novruzctf/2026/rounds/main/rev/001-analyze-application",
+                  "slug": "001-analyze-application"
+                },
+                {
+                  "category": "rev",
+                  "id": "novruzctf-2026-main-rev-002",
+                  "name": "Baby_Rev",
+                  "path": "competitions/novruzctf/2026/rounds/main/rev/002-baby-rev",
+                  "slug": "002-baby-rev"
+                },
+                {
+                  "category": "rev",
+                  "id": "novruzctf-2026-main-rev-003",
+                  "name": "Malware",
+                  "path": "competitions/novruzctf/2026/rounds/main/rev/003-malware",
+                  "slug": "003-malware"
+                },
+                {
+                  "category": "rev",
+                  "id": "novruzctf-2026-main-rev-004",
+                  "name": "Pylingual",
+                  "path": "competitions/novruzctf/2026/rounds/main/rev/004-pylingual",
+                  "slug": "004-pylingual"
+                },
+                {
+                  "category": "rev",
+                  "id": "novruzctf-2026-main-rev-005",
+                  "name": "Suspicious_IoT_Firmware",
+                  "path": "competitions/novruzctf/2026/rounds/main/rev/005-suspicious-iot-firmware",
+                  "slug": "005-suspicious-iot-firmware"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/novruzctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "novruzctf",
+      "name": "NovruzCTF",
+      "path": "competitions/novruzctf"
+    }
+  ],
   "schema_version": "1.0"
 }
